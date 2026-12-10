@@ -1,0 +1,56 @@
+.attendance-chart-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 22px;
+  min-width: 0;
+}
+
+.attendance-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.attendance-chart-header h3 {
+  margin: 0 0 5px;
+  color: #1e293b;
+  font-size: 18px;
+}
+
+.attendance-chart-header p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.chart-period {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 9px 13px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.attendance-chart {
+  width: 100%;
+  height: 300px;
+  direction: ltr;
+}
+
+@media (max-width: 600px) {
+  .attendance-chart-card {
+    padding: 15px;
+  }
+
+  .attendance-chart {
+    height: 260px;
+  }
+
+  .attendance-chart-header {
+    align-items: flex-start;
+  }
+}

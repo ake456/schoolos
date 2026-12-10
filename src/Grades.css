@@ -1,0 +1,285 @@
+.grades-page {
+  direction: rtl;
+  padding: 25px;
+  color: #1e293b;
+}
+
+.grades-header,
+.grades-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.grades-header {
+  margin-bottom: 25px;
+}
+
+.grades-header h2 {
+  margin: 0 0 5px;
+  font-size: 25px;
+}
+
+.grades-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.add-grade-btn,
+.save-grade-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.grades-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.grade-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  padding: 22px;
+}
+
+.grade-stat-card svg {
+  color: #2563eb;
+}
+
+.grade-stat-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.grade-stat-card span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.grade-stat-card strong {
+  font-size: 24px;
+}
+
+.grade-form-card,
+.grades-content {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.grade-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.grade-form-heading h3,
+.grades-toolbar h3 {
+  margin: 0;
+}
+
+.grade-form-heading button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.grade-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.grade-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.grade-input-group label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.grade-input-group input,
+.grade-input-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  background: white;
+}
+
+.grade-input-group input:focus,
+.grade-input-group select:focus {
+  border-color: #2563eb;
+}
+
+.grade-form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.cancel-grade-btn {
+  background: #f1f5f9;
+  color: #475569;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.grades-toolbar {
+  margin-bottom: 22px;
+}
+
+.grades-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 270px;
+  padding: 10px 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+}
+
+.grades-search svg {
+  color: #94a3b8;
+}
+
+.grades-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+.grades-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.grades-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  text-align: right;
+}
+
+.grades-table th,
+.grades-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.grades-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 14px;
+}
+
+.grades-table td {
+  font-size: 14px;
+}
+
+.grade-result {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 20px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 12px;
+}
+
+.grade-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-grade-btn,
+.delete-grade-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.edit-grade-btn {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.delete-grade-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.grades-empty {
+  text-align: center;
+  padding: 45px 15px;
+  color: #64748b;
+}
+
+.grades-empty svg {
+  color: #94a3b8;
+}
+
+@media (max-width: 750px) {
+  .grades-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .grades-header,
+  .grades-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .grades-search {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .grades-page {
+    padding: 12px;
+  }
+
+  .grade-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grade-form-card,
+  .grades-content {
+    padding: 14px;
+  }
+}

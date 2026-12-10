@@ -1,0 +1,280 @@
+.users-page {
+  padding: 25px;
+  direction: rtl;
+}
+
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.users-header h2 {
+  margin: 0 0 7px;
+  color: #1e293b;
+  font-size: 24px;
+}
+
+.users-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.add-user-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-user-btn:hover {
+  background: #1d4ed8;
+}
+
+.users-summary {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  margin-bottom: 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  color: #2563eb;
+}
+
+.users-summary span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.users-summary h2 {
+  margin: 5px 0 0;
+  color: #1e293b;
+  font-size: 25px;
+}
+
+.user-form-card,
+.users-content {
+  padding: 23px;
+  margin-bottom: 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+}
+
+.user-form-header,
+.users-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.user-form-header h3,
+.users-toolbar h3 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 17px;
+}
+
+.user-form-header button {
+  display: flex;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.user-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.user-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.user-form-grid input,
+.user-form-grid select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  background: white;
+}
+
+.user-form-grid input:focus,
+.user-form-grid select:focus {
+  border-color: #2563eb;
+}
+
+.user-form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.user-form-actions button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.user-form-actions button[type="submit"] {
+  background: #2563eb;
+  color: white;
+}
+
+.user-form-actions button[type="button"] {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.users-toolbar {
+  flex-wrap: wrap;
+}
+
+.users-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 280px;
+  max-width: 100%;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #64748b;
+}
+
+.users-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+}
+
+.users-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+}
+
+.users-table th,
+.users-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.users-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.users-table td {
+  color: #334155;
+  font-size: 14px;
+}
+
+.user-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+}
+
+.user-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.user-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 33px;
+  height: 33px;
+  border: none;
+  border-radius: 7px;
+  background: #f1f5f9;
+  color: #475569;
+  cursor: pointer;
+}
+
+.user-actions button:hover {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.users-empty {
+  padding: 45px 15px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.users-empty h3 {
+  color: #334155;
+}
+
+.users-empty p {
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .users-page {
+    padding: 15px;
+  }
+
+  .users-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .user-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .users-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .users-search {
+    width: 100%;
+  }
+}
